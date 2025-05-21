@@ -1,0 +1,180 @@
+<!-- Created with Jaspersoft Studio version 7.0.2.final using JasperReports Library version 7.0.2-31532122640f516c6d17238ae0e41a08113d5ac0  -->
+<jasperReport name="Blank_A4" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="794d91d1-9926-4c8d-98b2-07ee228a20c2">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_CH" mode="Opaque" backcolor="#BFE1FF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+		<box>
+			<pen lineWidth="0.5" lineColor="#000000"/>
+			<topPen lineWidth="0.5" lineColor="#000000"/>
+			<leftPen lineWidth="0.5" lineColor="#000000"/>
+			<bottomPen lineWidth="0.5" lineColor="#000000"/>
+			<rightPen lineWidth="0.5" lineColor="#000000"/>
+		</box>
+	</style>
+	<dataset name="itemsDataset" uuid="b1ce829b-c718-4ebb-ae31-8b8725a59a96">
+		<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+		<query language="sql"><![CDATA[]]></query>
+		<field name="quantity" class="java.lang.String"/>
+		<field name="unit" class="java.lang.String"/>
+		<field name="description" class="java.lang.String"/>
+		<field name="length" class="java.lang.String"/>
+		<field name="width" class="java.lang.String"/>
+		<field name="height" class="java.lang.String"/>
+		<field name="price_unit" class="java.lang.String"/>
+		<field name="price_item" class="java.lang.String"/>
+	</dataset>
+	<parameter name="company_logo" class="java.io.InputStream"/>
+	<parameter name="company_name" class="java.lang.String"/>
+	<parameter name="quote_items" class="net.sf.jasperreports.engine.data.JRBeanArrayDataSource"/>
+	<query language="sql"><![CDATA[]]></query>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="image" uuid="24686bfc-0c65-4c43-8d26-4931e805b523" x="0" y="-1" width="80" height="80" onErrorType="Blank">
+			<expression><![CDATA[$P{company_logo}]]></expression>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="textField" uuid="634fc560-a1e7-4ad8-b13c-c77f01bb3cdf" x="180" y="0" width="200" height="30" fontSize="16.0" bold="true" hTextAlign="Center">
+			<expression><![CDATA[$P{company_name}]]></expression>
+		</element>
+	</title>
+	<pageHeader height="35" splitType="Stretch"/>
+	<detail>
+		<band height="260" splitType="Stretch">
+			<element kind="component" uuid="d2331daa-b41f-4fab-95fb-c50825c44920" x="0" y="0" width="550" height="260">
+				<component kind="table">
+					<datasetRun uuid="e201743d-2a55-4c5f-828d-c006b0593c9f" subDataset="itemsDataset">
+						<dataSourceExpression><![CDATA[$P{quote_items}]]></dataSourceExpression>
+					</datasetRun>
+					<column kind="single" uuid="75454702-c191-42fc-ad52-ad80949eef94" width="55">
+						<columnHeader height="30" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="07d4ed86-424a-4402-96e0-2f31da87a1f6" x="0" y="0" width="55" height="30" hTextAlign="Center" vTextAlign="Middle">
+								<text><![CDATA[CANTIDAD]]></text>
+							</element>
+						</columnHeader>
+						<detailCell height="30" style="Table_TD">
+							<element kind="textField" uuid="c14f13d0-a324-4d70-9f41-081c323be598" x="0" y="0" width="55" height="30" vTextAlign="Middle">
+								<expression><![CDATA[$F{quantity}]]></expression>
+							</element>
+							<property name="com.jaspersoft.studio.unit.width" value="px"/>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column1"/>
+					</column>
+					<column kind="single" uuid="05424dd9-aff5-4630-b079-2dc686bedeef" width="40">
+						<columnHeader height="30" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="aa14c6e4-6322-4dab-8420-11a6d73d7343" x="0" y="0" width="40" height="30" hTextAlign="Center" vTextAlign="Middle">
+								<text><![CDATA[UNIDAD]]></text>
+							</element>
+						</columnHeader>
+						<detailCell height="30" style="Table_TD">
+							<element kind="textField" uuid="3f3e687f-f7c0-447e-a9bf-951ba863f141" x="0" y="0" width="40" height="30" vTextAlign="Middle">
+								<expression><![CDATA[$F{unit}]]></expression>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column2"/>
+					</column>
+					<column kind="single" uuid="a6fdb8c3-2370-4b4d-8cca-a2c0dcfcef18" width="220">
+						<columnHeader height="30" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="f2231486-f05c-4e7a-879e-503ca5da8d78" x="0" y="0" width="220" height="30" hTextAlign="Center" vTextAlign="Middle">
+								<text><![CDATA[DESCRIPCIÓN]]></text>
+							</element>
+						</columnHeader>
+						<detailCell height="30" style="Table_TD">
+							<element kind="textField" uuid="269216dc-7b28-4c5a-98b2-2b4e71236ccc" x="0" y="0" width="220" height="30" vTextAlign="Middle">
+								<expression><![CDATA[$F{description}]]></expression>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column3"/>
+					</column>
+					<column kind="single" uuid="1d1252ad-82e4-42cf-8c4a-b884d729fe44" width="40">
+						<columnHeader height="30" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="1e2d95a8-b380-44c3-9b2a-33e5ee706734" x="0" y="0" width="40" height="30" hTextAlign="Center" vTextAlign="Middle">
+								<text><![CDATA[LARGO]]></text>
+							</element>
+						</columnHeader>
+						<detailCell height="30" style="Table_TD">
+							<element kind="textField" uuid="a9185b88-b10a-40fc-b199-9bc54e864ea7" x="0" y="0" width="40" height="30" vTextAlign="Middle">
+								<expression><![CDATA[$F{length}]]></expression>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column4"/>
+					</column>
+					<column kind="single" uuid="e727b5d2-b3f1-4ecf-8487-a73d87134bb4" width="40">
+						<columnHeader height="30" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="e53c6321-f72a-4b54-8315-e16cf19b2f17" x="0" y="0" width="40" height="30" hTextAlign="Center" vTextAlign="Middle">
+								<text><![CDATA[ANCHO]]></text>
+							</element>
+						</columnHeader>
+						<detailCell height="30" style="Table_TD">
+							<element kind="textField" uuid="d04e72b1-b7f1-43d4-9e9e-96183681847e" x="0" y="0" width="40" height="30" vTextAlign="Middle">
+								<expression><![CDATA[$F{width}]]></expression>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column5"/>
+					</column>
+					<column kind="single" uuid="d400f52b-64b1-4bc6-9819-ad17cfba288c" width="40">
+						<columnHeader height="30" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="f5a77238-5411-4005-84d6-a9b75628925d" x="0" y="0" width="40" height="30" hTextAlign="Center" vTextAlign="Middle">
+								<text><![CDATA[ALTO]]></text>
+							</element>
+						</columnHeader>
+						<detailCell height="30" style="Table_TD">
+							<element kind="textField" uuid="dc833eab-e456-49be-8555-0afd41462707" x="0" y="0" width="40" height="30" vTextAlign="Middle">
+								<expression><![CDATA[$F{height}]]></expression>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column6"/>
+					</column>
+					<column kind="single" uuid="ef433b38-b0cf-4b5c-9313-703581b586cb" width="60">
+						<columnHeader height="30" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="ddf83e7f-a4b9-4fed-8a93-62cabd320e0f" x="0" y="0" width="60" height="30" hTextAlign="Center" vTextAlign="Middle">
+								<text><![CDATA[VALOR UNI.]]></text>
+							</element>
+						</columnHeader>
+						<detailCell height="30" style="Table_TD">
+							<element kind="textField" uuid="dfd7ceaa-3e04-43d8-8ccf-1d0db1d02e37" x="0" y="0" width="60" height="30" vTextAlign="Middle">
+								<expression><![CDATA[$F{price_unit}]]></expression>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column7"/>
+					</column>
+					<column kind="single" uuid="274b377d-5a3a-4924-9b15-f2ad46aaa4d0" width="60">
+						<columnHeader height="30" rowSpan="1" style="Table_CH">
+							<element kind="staticText" uuid="160f355f-b5fa-4065-86bc-2d3712cb1053" x="0" y="0" width="60" height="30" hTextAlign="Center" vTextAlign="Middle">
+								<text><![CDATA[VR. TOTAL]]></text>
+							</element>
+						</columnHeader>
+						<detailCell height="30" style="Table_TD">
+							<element kind="textField" uuid="182611c6-6f03-47e2-bd22-4da3a8a7d5b1" x="0" y="0" width="60" height="30" vTextAlign="Middle">
+								<expression><![CDATA[$F{price_item}]]></expression>
+							</element>
+						</detailCell>
+						<property name="com.jaspersoft.studio.components.table.model.column.name" value="Column8"/>
+					</column>
+				</component>
+				<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.VerticalRowLayout"/>
+				<property name="com.jaspersoft.studio.table.style.table_header" value="Table_TH"/>
+				<property name="com.jaspersoft.studio.table.style.column_header" value="Table_CH"/>
+				<property name="com.jaspersoft.studio.table.style.detail" value="Table_TD"/>
+			</element>
+		</band>
+	</detail>
+	<pageFooter height="54" splitType="Stretch"/>
+</jasperReport>
