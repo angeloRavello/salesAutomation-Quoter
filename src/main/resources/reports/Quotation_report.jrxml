@@ -1,0 +1,304 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="Quotation_report" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="598a37ce-1be1-434c-8b81-b209cd420b7b">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<parameter name="head_title" class="java.lang.String"/>
+	<parameter name="head_address" class="java.lang.String"/>
+	<parameter name="head_phone" class="java.lang.String"/>
+	<parameter name="head_email" class="java.lang.String"/>
+	<parameter name="head_quotation" class="java.lang.String"/>
+	<parameter name="client_document" class="java.lang.String"/>
+	<parameter name="client_name" class="java.lang.String"/>
+	<parameter name="client_contact" class="java.lang.String"/>
+	<parameter name="client_date" class="java.lang.String"/>
+	<parameter name="client_city" class="java.lang.String"/>
+	<parameter name="client_phone" class="java.lang.String"/>
+	<parameter name="client_address" class="java.lang.String"/>
+	<parameter name="client_email" class="java.lang.String"/>
+	<parameter name="client_discount" class="java.lang.String"/>
+	<parameter name="client_payment" class="java.lang.String"/>
+	<parameter name="company_logo" class="java.io.InputStream"/>
+	<parameter name="product_quantity" class="java.lang.String"/>
+	<parameter name="product_unit" class="java.lang.String"/>
+	<parameter name="product_name" class="java.lang.String"/>
+	<parameter name="product_length" class="java.lang.String"/>
+	<parameter name="product_width" class="java.lang.String"/>
+	<parameter name="product_height" class="java.lang.String"/>
+	<parameter name="product_unit_value" class="java.lang.String"/>
+	<parameter name="product_total_value" class="java.lang.String"/>
+	<parameter name="quote_items" class="net.sf.jasperreports.engine.JRDataSource"/>
+	<parameter name="quote_total" class="java.lang.String"/>
+	<parameter name="quote_subtotal" class="java.lang.String"/>
+	<parameter name="quote_igv" class="java.lang.String"/>
+	<parameter name="quote_delivery_date" class="java.lang.String"/>
+	<parameter name="payment_methods" class="java.lang.String"/>
+	<parameter name="quote_validity" class="java.lang.String"/>
+	<parameter name="employee_name" class="java.lang.String"/>
+	<parameter name="employee_phone" class="java.lang.String"/>
+	<query language="sql"><![CDATA[]]></query>
+	<field name="product_quantity" class="java.lang.String"/>
+	<field name="product_unit" class="java.lang.String"/>
+	<field name="product_name" class="java.lang.String"/>
+	<field name="product_length" class="java.lang.String"/>
+	<field name="product_width" class="java.lang.String"/>
+	<field name="product_height" class="java.lang.String"/>
+	<field name="product_unit_value" class="java.lang.String"/>
+	<field name="product_total_value" class="java.lang.String"/>
+	<background splitType="Stretch"/>
+	<title height="87" splitType="Stretch">
+		<element kind="rectangle" uuid="4243bd02-27f7-4a0d-ae85-897ab30141e7" x="0" y="0" width="100" height="79"/>
+		<element kind="rectangle" uuid="c85ad454-3524-47dd-98a7-535f2a7469f2" x="100" y="0" width="460" height="79"/>
+		<element kind="textField" uuid="2e54c160-9156-4a91-ae64-5ec0fb90909c" x="110" y="9" width="434" height="20" fontName="Arial" fontSize="16.0" blankWhenNull="true" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA[$P{head_title}]]></expression>
+		</element>
+		<element kind="textField" uuid="d60c62d2-1c98-4ee9-8a59-cb0a6b625a7f" x="110" y="29" width="434" height="12" fontName="Arial" blankWhenNull="true" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA[$P{head_address}]]></expression>
+		</element>
+		<element kind="textField" uuid="54f84ec5-e721-4f47-8a02-9670bda93aae" x="110" y="41" width="434" height="12" fontName="Arial" blankWhenNull="true" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA[$P{head_phone}]]></expression>
+		</element>
+		<element kind="textField" uuid="b733ff27-994d-49cc-ace3-5216a2f3f06d" x="110" y="53" width="434" height="12" fontName="Arial" blankWhenNull="true" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA[$P{head_email}]]></expression>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="image" uuid="9adb6291-8948-4969-98d8-088602a54e75" x="15" y="6" width="69" height="69" scaleImage="RealHeight" onErrorType="Blank" usingCache="true">
+			<expression><![CDATA[$P{company_logo}]]></expression>
+		</element>
+	</title>
+	<pageHeader height="108" splitType="Stretch">
+		<element kind="rectangle" uuid="62728a13-cf62-4a82-b554-87003c8ede60" x="0" y="21" width="560" height="67"/>
+		<element kind="line" uuid="e8b19c82-8fda-4c1c-8dfd-28ff1b3391ac" x="0" y="37" width="560" height="1"/>
+		<element kind="staticText" uuid="75da0e37-4678-49cd-bb9a-936228a2ea68" x="0" y="21" width="82" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[RUC/DNI]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="c1dcf3ef-4240-4b0b-87e1-e38728157f6f" x="85" y="21" width="242" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[CLIENTE]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="fb138ae0-8d46-4ccf-b859-ef8b3de33dc4" x="328" y="21" width="110" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[CONTACTO]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="9f1e5bbc-4345-4718-926a-9a8561329288" x="439" y="21" width="62" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[FECHA]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="1af950bd-a1dc-4a7c-bd64-90aed3e76b04" stretchType="NoStretch" x="502" y="21" width="58" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[CIUDAD]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="line" uuid="29345a0d-1f47-4bcb-ae52-966fc2265979" x="0" y="54" width="560" height="1"/>
+		<element kind="line" uuid="ba40bd65-b381-4ff0-afa7-7cb3be74b7aa" x="0" y="71" width="560" height="1"/>
+		<element kind="staticText" uuid="16100860-8519-4cc5-8687-00c4be5c67dc" x="0" y="55" width="82" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[TELÉFONO]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="7ec12fc9-88d4-4f05-bde5-6acd78965f1e" x="85" y="55" width="242" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[DIRECCIÓN]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="584a2899-d720-45e3-81f4-ce9ec5918538" x="328" y="55" width="110" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[EMAIL]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="741087f2-0402-4e1b-ac7c-af244404fb38" x="439" y="55" width="62" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[DESCUENTO]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="88ab2b7e-a6a0-4af4-9be6-5ee0fd7b8a2e" x="502" y="55" width="58" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[F. PAGO]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="line" uuid="00ac119f-cfc1-49a0-afab-088077f031ab" x="82" y="21" width="1" height="67"/>
+		<element kind="line" uuid="cdfad301-b0f7-4c36-8abf-7a28c9752a7d" x="327" y="21" width="1" height="67"/>
+		<element kind="line" uuid="386e1d34-3a67-4d68-aca2-9b4c65405fe8" x="438" y="21" width="1" height="67"/>
+		<element kind="line" uuid="1029b312-26c3-461e-a834-b786002006fe" x="501" y="21" width="1" height="67"/>
+		<element kind="textField" uuid="715de8aa-bf45-432e-9568-b808c1b5c508" x="254" y="2" width="100" height="19" fontName="Arial" blankWhenNull="true" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<expression><![CDATA[$P{head_quotation}]]></expression>
+		</element>
+		<element kind="textField" uuid="6179b5ff-40b5-4c48-aae9-401d89bc15e7" x="2" y="38" width="80" height="16" fontName="Arial" fontSize="8.0" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{client_document}]]></expression>
+		</element>
+		<element kind="textField" uuid="e26a46ae-febf-4b8b-a846-5ed9f08753f4" x="2" y="72" width="80" height="16" fontName="Arial" fontSize="8.0" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{client_phone}]]></expression>
+		</element>
+		<element kind="textField" uuid="5c788aa3-fcff-4c07-9003-db0b0962ba25" x="85" y="38" width="242" height="16" fontName="Arial" fontSize="8.0" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{client_name}]]></expression>
+		</element>
+		<element kind="textField" uuid="a0b26d65-f9ad-413c-abc3-876fbb016213" x="85" y="72" width="242" height="16" fontName="Arial" fontSize="8.0" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{client_address}]]></expression>
+		</element>
+		<element kind="textField" uuid="2c222968-9428-4e03-930e-7fdda9763721" x="330" y="38" width="108" height="16" fontName="Arial" fontSize="8.0" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{client_contact}]]></expression>
+		</element>
+		<element kind="textField" uuid="9fecfa06-7865-4898-8356-5f0d0aadb1a3" x="330" y="72" width="108" height="16" fontName="Arial" fontSize="8.0" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{client_email}]]></expression>
+		</element>
+		<element kind="textField" uuid="b1482487-daef-413b-a462-4a14f75c590e" x="441" y="38" width="60" height="16" fontName="Arial" fontSize="8.0" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{client_date}]]></expression>
+		</element>
+		<element kind="textField" uuid="6236811f-227b-4c3b-a3af-2bc1ecde02c9" x="441" y="72" width="60" height="16" fontName="Arial" fontSize="8.0" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{client_discount}]]></expression>
+		</element>
+		<element kind="textField" uuid="028ee9ff-4a04-4f20-863c-442a713d662d" x="504" y="38" width="56" height="16" fontName="Arial" fontSize="8.0" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{client_city}]]></expression>
+		</element>
+		<element kind="textField" uuid="549bd3db-0dc1-4af6-bea5-09da377da372" x="504" y="72" width="56" height="16" fontName="Arial" fontSize="8.0" blankWhenNull="true" vTextAlign="Middle">
+			<expression><![CDATA[$P{client_payment}]]></expression>
+		</element>
+	</pageHeader>
+	<columnHeader height="16" splitType="Stretch">
+		<element kind="rectangle" uuid="6092001e-79aa-448a-97a9-afa5ea99d45b" x="0" y="0" width="560" height="16">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="line" uuid="413eef5a-25fb-4433-87c2-3299f44b5a51" x="83" y="0" width="1" height="16"/>
+		<element kind="staticText" uuid="422e4ea4-36e8-4ca2-890d-cd5250caf2f5" x="0" y="0" width="45" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[CANTIDAD]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+		</element>
+		<element kind="line" uuid="b5522093-4ff5-40b6-8c61-fa87337f2959" x="45" y="0" width="1" height="16"/>
+		<element kind="staticText" uuid="2a791e55-3118-4c76-affa-a99772c05477" x="46" y="0" width="37" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[UNIDAD]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+		</element>
+		<element kind="staticText" uuid="583d5665-8254-49aa-9afb-ce8d993f287e" x="502" y="0" width="58" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[VR. TOTAL]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="line" uuid="f5831f90-907d-48e9-8355-d592ec9a5c95" x="501" y="0" width="1" height="16"/>
+		<element kind="staticText" uuid="a41df336-5aa5-49da-a6ab-a118bc5db183" x="439" y="0" width="62" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[VALOR UNI.]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="line" uuid="50eb20af-ca79-48d6-8c70-079cbda638bc" x="438" y="0" width="1" height="16"/>
+		<element kind="staticText" uuid="d6af0a55-2d2a-4247-b673-25055b493cc8" x="365" y="0" width="36" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[ANCHO]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="line" uuid="d30afb5a-ac8d-40a1-b913-e8ba5a767846" x="401" y="0" width="1" height="16"/>
+		<element kind="line" uuid="356a639a-46b5-4bcd-b56d-8f82c2ae7da9" x="364" y="0" width="1" height="16"/>
+		<element kind="line" uuid="66577276-bb82-488e-b1d8-5c1db2dd06de" x="327" y="0" width="1" height="16"/>
+		<element kind="staticText" uuid="b3d23540-7851-48c2-9d99-79bd3768e257" x="402" y="0" width="36" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[ALTO]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="4f0fd4be-44a7-4f63-b7f3-142c5a5d5b63" x="328" y="0" width="36" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[LARGO]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="aa0b8368-ab64-475f-ae36-48fcf273881c" x="84" y="0" width="235" height="16" fontName="Arial" fontSize="8.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[DESCRIPCIÓN]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</columnHeader>
+	<detail>
+		<band height="16" splitType="Stretch">
+			<element kind="rectangle" uuid="60cbcde1-3710-439a-9258-0f1e140dad18" x="0" y="0" width="560" height="16">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="line" uuid="8527842d-85c2-4acc-88b2-e339481ab1fe" x="45" y="0" width="1" height="16"/>
+			<element kind="line" uuid="069793ff-4fa6-4d45-92e4-dbfc416b451a" x="83" y="0" width="1" height="16"/>
+			<element kind="line" uuid="3560768a-7ec2-42be-b24a-95442b31fdbe" x="327" y="0" width="1" height="16"/>
+			<element kind="line" uuid="20e05270-3f85-4c11-8016-7ac1b52322ac" x="364" y="0" width="1" height="16"/>
+			<element kind="line" uuid="b46bfc29-a66d-47ec-8d7b-76ad4f8607a5" x="401" y="0" width="1" height="16"/>
+			<element kind="line" uuid="c90848ea-dd86-4af0-b665-d5c71542ac21" x="438" y="0" width="1" height="16"/>
+			<element kind="line" uuid="ed22a21d-6606-47e2-bfdd-89acb5d584cb" x="501" y="0" width="1" height="16"/>
+			<element kind="textField" uuid="666e32f8-05f3-44ee-a1b4-613e161b4a78" x="0" y="0" width="43" height="16" fontName="Arial" fontSize="8.0" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{product_quantity}]]></expression>
+			</element>
+			<element kind="textField" uuid="1e2318b7-87e2-4fa9-965b-625c35d61af0" x="46" y="0" width="35" height="16" fontName="Arial" fontSize="8.0" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{product_unit}]]></expression>
+			</element>
+			<element kind="textField" uuid="af52b8b0-023e-4d82-b6f6-37f4ea4580fe" x="86" y="0" width="233" height="16" fontName="Arial" fontSize="8.0" vTextAlign="Middle">
+				<expression><![CDATA[$F{product_name}]]></expression>
+			</element>
+			<element kind="textField" uuid="1c739995-2ba0-4f79-be38-1c115b5f4e51" x="328" y="0" width="36" height="16" fontName="Arial" fontSize="8.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{product_length}]]></expression>
+			</element>
+			<element kind="textField" uuid="5ba5321e-cf3a-416e-ad19-71614e211143" x="365" y="0" width="36" height="16" fontName="Arial" fontSize="8.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{product_width}]]></expression>
+			</element>
+			<element kind="textField" uuid="e968c72e-267e-4b56-9f52-de7351abf1a1" x="402" y="0" width="36" height="16" fontName="Arial" fontSize="8.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{product_height}]]></expression>
+			</element>
+			<element kind="textField" uuid="b3a44c27-28b4-4e86-bd04-8b630a1370f2" x="439" y="0" width="60" height="16" fontName="Arial" fontSize="8.0" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{product_unit_value}]]></expression>
+			</element>
+			<element kind="textField" uuid="59ac77d2-a908-4821-b287-9e596fa48445" x="502" y="0" width="56" height="16" fontName="Arial" fontSize="8.0" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{product_total_value}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<columnFooter splitType="Stretch">
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</columnFooter>
+	<pageFooter splitType="Stretch"/>
+	<summary height="243" splitType="Stretch">
+		<element kind="rectangle" uuid="c98a5bc0-52da-4031-b358-373cbe7f1446" x="0" y="0" width="560" height="48">
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="line" uuid="1944f8f6-8b5e-4e74-b5a8-73a78e0755db" x="501" y="0" width="1" height="48"/>
+		<element kind="line" uuid="6aa1df5e-b278-4e12-83d0-ffc706246f64" x="438" y="0" width="1" height="48"/>
+		<element kind="line" uuid="44999a58-7ac8-4500-8380-fd2018166eb0" x="439" y="15" width="121" height="1"/>
+		<element kind="line" uuid="8545d463-8c69-4994-a2f2-54a223e4d13b" x="439" y="31" width="121" height="1"/>
+		<element kind="staticText" uuid="e0d375b1-0a1c-4780-9646-16db08086e8b" x="441" y="0" width="60" height="16" fontName="Arial" fontSize="8.0" bold="true" vTextAlign="Middle">
+			<text><![CDATA[SUB TOTAL  S/]]></text>
+		</element>
+		<element kind="staticText" uuid="6f524640-606e-4bec-bede-8ce37610677e" x="441" y="16" width="60" height="16" fontName="Arial" fontSize="8.0" bold="true" vTextAlign="Middle">
+			<text><![CDATA[18% IGV        S/]]></text>
+		</element>
+		<element kind="staticText" uuid="c33d6888-d4df-4c0d-8683-420b0a33158f" x="441" y="32" width="60" height="16" fontName="Arial" fontSize="8.0" bold="true" vTextAlign="Middle">
+			<text><![CDATA[TOTAL           S/]]></text>
+		</element>
+		<element kind="textField" uuid="9ea4854e-d7f0-4582-b96b-b672131f0d38" x="502" y="0" width="56" height="16" fontName="Arial" fontSize="8.0" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[$P{quote_subtotal}]]></expression>
+		</element>
+		<element kind="textField" uuid="28872626-99e8-465d-af64-e5af09c92a6f" x="502" y="16" width="56" height="16" fontName="Arial" fontSize="8.0" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[$P{quote_igv}]]></expression>
+		</element>
+		<element kind="textField" uuid="e75b6f49-4251-4cc8-8e92-8ba97c9484c4" x="502" y="32" width="56" height="16" fontName="Arial" fontSize="8.0" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[$P{quote_total}]]></expression>
+		</element>
+		<element kind="staticText" uuid="eb4a3fad-c290-4e62-a819-f6ffe641c279" x="2" y="5" width="317" height="11" fontName="Arial" fontSize="8.0" vTextAlign="Middle">
+			<text><![CDATA[INCLUYE ENVIO DE MERCADERIA AL CLIENTE]]></text>
+		</element>
+		<element kind="textField" uuid="0058898f-d61a-4311-bbdd-96f627161e79" x="2" y="18" width="317" height="11" fontName="Arial" fontSize="8.0" vTextAlign="Middle">
+			<expression><![CDATA[$P{quote_delivery_date}]]></expression>
+		</element>
+		<element kind="staticText" uuid="5c58ec44-5c80-4587-8605-c9fa2757655a" x="3" y="56" width="279" height="34" fontName="Arial" fontSize="8.0" vTextAlign="Middle">
+			<text><![CDATA[OBSERVACION: Se debe considerar un 10% mas o menos de la fabricacion total de cajas convencionales o troqueladas.]]></text>
+		</element>
+		<element kind="staticText" uuid="ff2a217d-1348-4d46-8c5d-405ee319b368" x="3" y="90" width="279" height="34" fontName="Arial" fontSize="8.0" vTextAlign="Middle">
+			<text><![CDATA[-Tener presente que en cada produccion se puede presentar variaciones de tonalidad de papel sin alterar la funcionalidad, resistencia y el gramaje.]]></text>
+		</element>
+		<element kind="staticText" uuid="3468c69a-4551-4603-828a-7a00e0e95e41" x="3" y="128" width="317" height="11" fontName="Arial" fontSize="8.0" vTextAlign="Middle">
+			<text><![CDATA[Formas de Pago]]></text>
+		</element>
+		<element kind="textField" uuid="ba21bf89-fd1e-4423-aca0-1267b535ba20" x="3" y="139" width="317" height="51" fontName="Arial" fontSize="8.0">
+			<expression><![CDATA[$P{payment_methods}]]></expression>
+		</element>
+		<element kind="textField" uuid="abc62ff0-9a6f-4598-8194-7d1ba62af96b" x="3" y="194" width="279" height="13" fontName="Arial" fontSize="8.0" vTextAlign="Middle">
+			<expression><![CDATA[$P{quote_validity}]]></expression>
+		</element>
+		<element kind="staticText" uuid="25799c48-3be1-4ad9-acd8-e75c1a6855c9" x="3" y="212" width="52" height="11" fontName="Arial" fontSize="8.0" vTextAlign="Middle">
+			<text><![CDATA[Atendido por:]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+		</element>
+		<element kind="textField" uuid="665602e5-d2ed-4e25-b1df-abe344fc0475" x="55" y="212" width="227" height="11" fontName="Arial" fontSize="8.0" vTextAlign="Middle">
+			<expression><![CDATA[$P{employee_name}]]></expression>
+		</element>
+		<element kind="textField" uuid="74afa0f7-d01d-4d88-8ebe-d1b6b9ad8666" x="55" y="223" width="227" height="11" fontName="Arial" fontSize="8.0" vTextAlign="Middle">
+			<expression><![CDATA[$P{employee_phone}]]></expression>
+		</element>
+	</summary>
+</jasperReport>
